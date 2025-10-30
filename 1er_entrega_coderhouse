@@ -1,0 +1,55 @@
+base_datos = {"ara": "1234" , "juan": "1255"}
+
+def login(nombre, contrasenia):
+    clave = base_datos.get(nombre)
+    if clave == contrasenia:
+        print("Login Corecto")
+    else:
+        print("Login Incorrecto")
+
+def guardar(nombre, contrasenia):
+    if base_datos.get(nombre) == None :
+        base_datos[nombre] = contrasenia
+    else:
+        print("Usuario ya existente")
+
+def mostrar(nombre):
+    contrasenia = base_datos.get(nombre)
+    if base_datos.get(nombre) == None:
+        print("Usuario inexistente")
+    else:
+        print(f"El usuario es {nombre}, su contraseña es {contrasenia}")    
+
+while True:
+
+    opcion = input("""
+ Menu:
+ 1- Login                   
+ 2- Mostrar
+ 3- Guardar
+ 4- Salir
+ Elija una opcion ... """)  
+
+    if opcion == "1":
+        nombre_usuario = input("Ingrese el nombre del usuario: ")
+        contrasenia_usuario = input("Ingrese la contraseña: ")
+        login(nombre_usuario, contrasenia_usuario)
+    elif opcion == "2":
+        nombre_usuario = input("Ingrese nombre de usuario: ")
+        mostrar(nombre_usuario)
+    elif opcion == "3":
+        nombre_usuario = input("Ingrese el nombre del usuario: ")
+        contrasenia_usuario = input("Ingrese la contraseña: ")
+        guardar(nombre_usuario, contrasenia_usuario) 
+    elif opcion == "4":
+        print("Hasta Luego ...")
+        break
+    else:
+        print("ingrese una opcion valida")
+
+
+
+ 
+
+ 
+     

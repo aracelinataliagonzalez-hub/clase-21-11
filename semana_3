@@ -1,0 +1,8 @@
+texto = "gordon lanzó su curva&strawberry ha fallado por un pie! -gritó Joe Castiglione&dos pies -le corrigió Troop&strawberry menea la cabeza como disgustado… -agrega el comentarista"
+lista_1 = texto.split("&")
+resultado = []
+resultado.append(lista_1[0].capitalize() +"....")
+resultado.append("-" + lista_1[1][0].upper() + lista_1[1][1:]+ ".")
+resultado.append("-" + lista_1[2][0].upper() + lista_1[2][1:].replace("-", "")  + ".")
+resultado.append("-" + lista_1[3][0].upper() + lista_1[3][1:] + ".")
+print("\n".join(resultado))

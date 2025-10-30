@@ -1,0 +1,4 @@
+base_datos = {"ara": "1231", "juan": "3256"}
+
+for _ in range(len(base_datos)):
+    print("el usuario es:", base_datos[_])

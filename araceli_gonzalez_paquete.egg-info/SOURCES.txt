@@ -1,0 +1,8 @@
+setup.py
+Araceli_Gonzalez_paquete/__init__.py
+Araceli_Gonzalez_paquete/cliente.py
+Araceli_Gonzalez_paquete/main.py
+araceli_gonzalez_paquete.egg-info/PKG-INFO
+araceli_gonzalez_paquete.egg-info/SOURCES.txt
+araceli_gonzalez_paquete.egg-info/dependency_links.txt
+araceli_gonzalez_paquete.egg-info/top_level.txt
